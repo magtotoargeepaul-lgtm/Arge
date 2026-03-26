@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Argee | Personal Website</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 50px;
+    background: #020617;
+    position: sticky;
+    top: 0;
+}
+
+nav h1 {
+    color: #38bdf8;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* SECTIONS */
+section {
+    padding: 80px 50px;
+    min-height: 100vh;
+}
+
+/* HOME */
+#home {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#home h2 {
+    font-size: 40px;
+}
+
+.btn {
+    padding: 12px 25px;
+    background: #38bdf8;
+    border: none;
+    border-radius: 8px;
+    color: black;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.btn:hover {
+    background: #0ea5e9;
+}
+
+/* CARDS */
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px;
+}
+
+/* CONTACT */
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #020617;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <h1>Argee</h1>
+    <div>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+    <div>
+        <h2>Hello, I'm Argee 👋</h2>
+        <p>I am a student who loves creating websites and creative projects.</p>
+        <button class="btn" onclick="goToAbout()">Learn More</button>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a Grade 12 ABM student. I enjoy making websites, coding,
+        and exploring new ideas. I want to improve my skills and become
+        successful in the future.
+    </p>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>💻 Personal Website</h3>
+            <p>This website that you are viewing right now.</p>
+            <button class="btn" onclick="alert('You are already here!')">View</button>
+        </div>
+
+        <div class="card">
+            <h3>💌 Love Letter App</h3>
+            <p>A fun interactive love letter with buttons.</p>
+            <button class="btn" onclick="alert('Project coming soon!')">View</button>
+        </div>
+
+        <div class="card">
+            <h3>🏦 Online Bank UI</h3>
+            <p>A simple banking system simulation.</p>
+            <button class="btn" onclick="alert('Still in progress!')">View</button>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <form onsubmit="sendMessage(event)">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message"></textarea>
+        <button class="btn" type="submit">Send</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Argee. All rights reserved.</p>
+</footer>
+
+<script>
+function goToAbout() {
+    document.getElementById("about").scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+function sendMessage(e) {
+    e.preventDefault();
+    alert("Message sent successfully!");
+}
+</script>
+
+</body>
+</html>
